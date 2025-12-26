@@ -1,0 +1,25 @@
+Thank you for purchasing our Bahama Mamas map! https://discord.gg/8shfvxsPDg
+
+Things to know and things that you HAVE TO DO:
+
+- please start this resource (fiv3devs_bahamamamas_addon) AFTER the original bahama mamas (fiv3devs_bahamamamas) in the server.cfg. 
+
+like this:
+
+start fiv3devs_bahamamamas
+start fiv3devs_bahamamamas_addon
+
+- please REPLACE the file named "5d_bahamamamas.ytyp" in the stream folder of our "fiv3devs_bahamamamas" map with the one provided inside the
+folder called "REPLACE IN THE MAIN BAHAMA MAP"
+
+If you need quick help please visit our FAQ page here: https://fiv3devs.tebex.io/faq
+
+For any additional support, we're available here: https://discord.gg/8shfvxsPDg
+
+Doorlocks:
+
+- ex_prop_door_lowbank_roof X:-1375,885 Y:-634,0681 Z:22,91353 (second security room)
+- xm_int_lev_xm17_base_door X:-1384,287 Y:-636,1827 Z:22,8396 (torture room)
+- xm_int_lev_xm17_base_door X:-1391,323 Y:-636,5922 Z:22,8396 (prison room)
+- v_ilev_ph_cellgate X:-1392,641 Y:-639,1805 Z:22,92024 (prison cell)
+
